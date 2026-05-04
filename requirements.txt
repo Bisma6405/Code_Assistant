@@ -1,0 +1,11 @@
+# Core UI Framework
+streamlit>=1.35.0
+
+# ✅ Groq API SDK (NOT OpenAI!)
+groq>=0.9.0
+
+# Environment Variable Management
+python-dotenv>=1.0.1
+
+# Enhanced Components
+streamlit-extras>=0.4.0
